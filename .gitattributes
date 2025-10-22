@@ -1,0 +1,25 @@
+# 设置默认行为
+* text=auto
+
+# 明确声明文本文件
+*.js text
+*.vue text
+*.css text
+*.html text
+*.json text
+*.md text
+*.txt text
+
+# 二进制文件不进行转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.mp3 binary
+*.wav binary
+*.ico binary
+*.pdf binary
+
+# 强制特定文件使用 LF
+package-lock.json -text
+yarn.lock -text
